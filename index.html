@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VALORANT - Tactical Shooter</title>
+    <style>
+        /* --- CSS STYLES --- */
+        
+        /* General Reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #0f1923; /* Dark Valorant background */
+            color: #ece8e1; /* Off-white text */
+        }
+
+        /* Navigation Bar */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 50px;
+            background-color: #0f1923;
+            border-bottom: 2px solid #ff4655; /* Valorant Red */
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            color: #ece8e1;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .nav-links a {
+            color: #ece8e1;
+            text-decoration: none;
+            margin-left: 30px;
+            font-weight: 600;
+            text-transform: uppercase;
+            font-size: 14px;
+            transition: color 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: #ff4655;
+        }
+
+        /* Hero Section (Main Banner) */
+        .hero {
+            height: 80vh;
+            background: linear-gradient(rgba(15, 25, 35, 0.7), rgba(15, 25, 35, 0.7)), 
+                        url('https://placehold.co/1920x1080/111/ff4655?text=Valorant+Background');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 60px;
+            text-transform: uppercase;
+            margin-bottom: 20px;
+            letter-spacing: 5px;
+        }
+
+        .hero p {
+            font-size: 20px;
+            margin-bottom: 40px;
+            max-width: 600px;
+        }
+
+        .btn {
+            padding: 15px 40px;
+            background-color: #ff4655;
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            text-transform: uppercase;
+            border: 2px solid #ff4655;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background-color: transparent;
+            color: #ff4655;
+        }
+
+        /* Agents Section */
+        .agents-section {
+            padding: 80px 50px;
+            text-align: center;
+        }
+
+        .section-title {
+            font-size: 36px;
+            text-transform: uppercase;
+            margin-bottom: 50px;
+            color: #ff4655;
+        }
+
+        .agent-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+
+        .agent-card {
+            background-color: #1f2731;
+            border: 1px solid #2f3640;
+            padding: 20px;
+            transition: transform 0.3s;
+        }
+
+        .agent-card:hover {
+            transform: translateY(-10px);
+            border-color: #ff4655;
+        }
+
+        .agent-card img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            margin-bottom: 15px;
+        }
+
+        .agent-card h3 {
+            font-size: 24px;
+            margin-bottom: 10px;
+        }
+
+        .role {
+            color: #ff4655;
+            font-size: 12px;
+            text-transform: uppercase;
+            font-weight: bold;
+            margin-bottom: 10px;
+            display: block;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #0f1923;
+            text-align: center;
+            padding: 40px;
+            border-top: 1px solid #2f3640;
+            font-size: 14px;
+            color: #8b9bb4;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="logo">VALORANT</div>
+        <div class="nav-links">
+            <a href="#">Home</a>
+            <a href="#agents">Agents</a>
+            <a href="#">Maps</a>
+            <a href="#">News</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <h1>WIN THE FUTURE</h1>
+        <p>Be the first to play the definitive tactical shooter. Choose your Agent, master your abilities, and outplay the competition.</p>
+        <a href="#" class="btn">Play Free</a>
+    </section>
+
+    <!-- Agents Section -->
+    <section id="agents" class="agents-section">
+        <h2 class="section-title">Choose Your Agent</h2>
+        
+        <div class="agent-grid">
+            <!-- Agent 1 -->
+            <div class="agent-card">
+                <img src="https://placehold.co/300x300/222/ff4655?text=JETT" alt="Jett">
+                <span class="role">Duelist</span>
+                <h3>Jett</h3>
+                <p>Fast, furious, and fearless. Jett is a Duelist who excels at getting the drop on enemies.</p>
+            </div>
+
+            <!-- Agent 2 -->
+            <div class="agent-card">
+                <img src="https://placehold.co/300x300/222/ff4655?text=SAGE" alt="Sage">
+                <span class="role">Sentinel</span>
+                <h3>Sage</h3>
+                <p>A disciplined soldier from Earth, Sage is a Sentinel who can heal allies and freeze enemies.</p>
+            </div>
+
+            <!-- Agent 3 -->
+            <div class="agent-card">
+                <img src="https://placehold.co/300x300/222/ff4655?text=VIPER" alt="Viper">
+                <span class="role">Controller</span>
+                <h3>Viper</h3>
+                <p>A brilliant chemist, Viper controls the battlefield with toxic clouds and acid walls.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2023 Riot Games, Inc. VALORANT and all related logos, properties, and characters are trademarks of Riot Games, Inc.</p>
+    </footer>
+
+</body>
+</html>
